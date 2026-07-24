@@ -1,0 +1,2 @@
+# Problem Statement
+NEXUS is a MySQL-only analytical database for a growing e-commerce company. It integrates customer activity, product catalogues, suppliers, warehouse stock, orders, payments, shipment tracking, returns, and product feedback. Managers need one trustworthy database to answer questions about revenue, profit, customer value, churn risk, delivery reliability, fraud indicators, and inventory shortages.
